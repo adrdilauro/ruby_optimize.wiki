@@ -1,1 +1,1 @@
-Welcome to the ruby_optimize wiki!
+Visit our [full documentation](https://github.com/adrdilauro/ruby_optimize/wiki/Full-documentation)
