@@ -1,1 +1,1 @@
-Visit our [full documentation](https://github.com/adrdilauro/ruby_optimize/wiki/Full-documentation)
+Home
